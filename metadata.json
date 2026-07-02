@@ -1,0 +1,6 @@
+{
+  "name": "Life OS",
+  "description": "A premium personal life management system combining productivity, habits, finance, NoFap, workout tracking, daily journaling, and AI coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
